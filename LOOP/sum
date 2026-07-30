@@ -1,0 +1,7 @@
+function getsum(a,b){
+  let c = a+b;
+  return c;
+  
+}
+let sum =getsum(3,5);
+console.log('sum is '+sum);
